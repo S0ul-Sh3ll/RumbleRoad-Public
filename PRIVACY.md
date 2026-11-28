@@ -1,7 +1,7 @@
 # Rumble Road – Privacy Policy
 
 **App:** Rumble Road (Android, package `com.rd.rumbleroad`)<br>
-**Effective date:** 12 November 2026
+**Effective date:** 28 November 2026
 
 This policy explains what information the Rumble Road game collects, how it is used, and the choices you have.
 
