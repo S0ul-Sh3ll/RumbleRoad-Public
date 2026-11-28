@@ -1,7 +1,7 @@
 # Rumble Road – Privacy Policy
 
 **App:** Rumble Road (Android, package `com.rd.rumbleroad`)<br>
-**Effective date:** 28 November 2026
+**Effective date:** 12 November 2026
 
 This policy explains what information the Rumble Road game collects, how it is used, and the choices you have.
 
@@ -17,19 +17,21 @@ This data never leaves your device and is not sent to us. Uninstalling the game 
 
 The game shows a banner advertisement during races, provided by Google AdMob. To serve and measure ads, Google's Mobile Ads SDK may collect and process information such as:
 
+- your device's advertising ID (Android Advertising ID);
 - IP address and approximate location derived from it;
 - device and app information (model, operating system, language, app version);
 - ad interactions (views and taps) and diagnostic data.
 
 This information is collected and used by Google under its own policies, including for personalised advertising, analytics and fraud prevention. Learn more: [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
-The game does not request or use your device's advertising ID (Android Advertising ID), so the ads shown are not personalised using it.
+You can reset or delete your advertising ID, or opt out of personalised ads, in your Android device settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your device).
 
 Where required by law (for example in the EEA, UK and Switzerland), you will be asked for consent before personalised ads are shown.
 
 ## 3. Permissions
 
 - **Internet and network state:** to load advertisements.
+- **Advertising ID:** used by Google AdMob as described above.
 - **Wake lock / foreground service:** used by the game engine and ads SDK to keep the screen and ads working while you play.
 
 The game does not access your contacts, photos, files, camera, microphone or precise location.
