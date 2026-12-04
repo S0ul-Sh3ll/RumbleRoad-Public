@@ -21,6 +21,10 @@
 </p>
 
 <p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.rd.rumbleroad"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
+</p>
+
+<p align="center">
   <a href="PRIVACY.md"><b>Privacy Policy</b></a>
   &nbsp;·&nbsp;
   <a href="mailto:rishabhdahiya.work@gmail.com"><b>Contact</b></a>
